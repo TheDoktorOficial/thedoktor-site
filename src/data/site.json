@@ -1,7 +1,6 @@
 {
-<<<<<<< HEAD
     "siteTitle": "The Doktor's Lab",
-    "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.'",
+    "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.",
     "nav": [
         {
             "label": "Início",
@@ -43,8 +42,4 @@
         "description": "Últimas novidades e atualizações.",
         "intro": "Acompanhe as notícias mais recentes:"
     }
-=======
-  "siteTitle": "The Doktor's Lab",
-  "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.'"
->>>>>>> c3917ea2afdb863d2a96f3e9e02bf5f4a7549d5f
 }
