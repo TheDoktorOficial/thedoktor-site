@@ -1,10 +1,11 @@
 ---
-title: 'Guia rápido de Markdown'
-description: 'Os elementos mais usados para escrever posts, com exemplos prontos para copiar.'
-pubDate: '2026-12-13'
-tags: ['markdown', 'referência']
+title: Guia rápido de Markdown
+description: >-
+  Os elementos mais usados para escrever posts, com exemplos prontos para
+  copiar.
+pubDate: 2026-12-13
+draft: true
 ---
-
 Uma colinha com o que você mais vai usar ao escrever.
 
 ## Texto
