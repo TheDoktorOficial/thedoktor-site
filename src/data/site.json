@@ -1,10 +1,4 @@
 {
   "siteTitle": "The Doktor's Lab",
-  "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.'",
-  "menu": [
-    {
-      "label": "teste",
-      "visible": false
-    }
-  ]
+  "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.'"
 }
