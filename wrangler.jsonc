@@ -1,4 +1,3 @@
-Set-Content -Path wrangler.jsonc -Encoding UTF8 -Value @'
 {
   "name": "thedoktor-site",
   "compatibility_date": "2026-12-08",
