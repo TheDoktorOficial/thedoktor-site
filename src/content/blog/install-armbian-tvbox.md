@@ -2,7 +2,7 @@
 title: "Instalando Armbian em uma TV Box"
 description: "Tutorial prático para instalar Armbian em TV Boxes Amlogic, configurar o DTB e validar o hardware."
 pubDate: 2026-12-14
-tags: ['tvbox', 'linux', 'armbian', 'amlogic']
+tags: ['tvbox', 'linux', 'armbian', 'amlogic', 'tutorial']
 ---
 
 # 🐧 Instalando Armbian em uma TV Box

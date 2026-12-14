@@ -1,12 +1,18 @@
 ---
-import PostList from '../../components/PostList.astro';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getPosts } from '../../lib/posts';
+import PostList from "../../components/PostList.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getPosts } from "../../lib/posts";
 
-const posts = await getPosts();
+const allPosts = await getPosts();
+const posts = allPosts.filter((post) =>
+	post.data.tags?.some((tag) => tag.toLowerCase() === "blog"),
+);
 ---
 
-<BaseLayout title="Blog" description="Posts sobre projetos práticos, infraestrutura e tecnologia.">
+<BaseLayout
+	title="Blog"
+	description="Posts sobre projetos práticos, infraestrutura e tecnologia."
+>
 	<h1>Blog</h1>
 	<PostList posts={posts} />
 </BaseLayout>
