@@ -1,0 +1,15 @@
+---
+interface Props {
+	date: Date;
+	/** Formato compacto (dd/mm/aaaa), usado em listas. */
+	short?: boolean;
+}
+
+const { date, short = false } = Astro.props;
+
+const label = short
+	? date.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' })
+	: date.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+<time datetime={date.toISOString()}>{label}</time>

@@ -1,0 +1,15 @@
+---
+import NewsFeed from '../components/NewsFeed.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+	title="Notícias Tech"
+	description="Curadoria e feed de notícias de tecnologia."
+>
+	<h1>Notícias Tech</h1>
+	<p class="lead">
+		Acompanhe as principais novidades do mundo da tecnologia e desenvolvimento.
+	</p>
+	<NewsFeed filters />
+</BaseLayout>

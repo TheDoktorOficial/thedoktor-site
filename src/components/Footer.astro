@@ -1,0 +1,44 @@
+---
+import { SITE_TITLE } from '../consts';
+
+const year = new Date().getFullYear();
+---
+
+<footer>
+	<div class="wrap row">
+		<p>&copy; {year} {SITE_TITLE}</p>
+		<nav aria-label="Rodapé">
+			<a href="/privacidade">Privacidade</a>
+			<a href="/rss.xml">RSS</a>
+		</nav>
+	</div>
+</footer>
+
+<style>
+	footer {
+		border-top: 1px solid var(--line);
+		color: var(--muted);
+		font-size: 0.9rem;
+	}
+	.row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem 1.5rem;
+		padding-block: 1.5rem;
+	}
+	p {
+		margin: 0;
+	}
+	nav {
+		display: flex;
+		gap: 1.25rem;
+	}
+	a {
+		color: var(--muted);
+	}
+	a:hover {
+		color: var(--red);
+	}
+</style>

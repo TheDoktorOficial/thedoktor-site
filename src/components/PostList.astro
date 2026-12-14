@@ -1,0 +1,71 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import FormattedDate from './FormattedDate.astro';
+
+interface Props {
+	posts: CollectionEntry<'blog'>[];
+}
+
+const { posts } = Astro.props;
+---
+
+{
+	posts.length === 0 ? (
+		<p class="empty">Nenhum post publicado ainda.</p>
+	) : (
+		<ul class="posts">
+			{posts.map((post) => (
+				<li>
+					<span class="date">
+						<FormattedDate date={post.data.pubDate} short />
+					</span>
+					<div>
+						<a href={`/blog/${post.id}/`}>{post.data.title}</a>
+						<p>{post.data.description}</p>
+					</div>
+				</li>
+			))}
+		</ul>
+	)
+}
+
+<style>
+	.posts {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	li {
+		display: grid;
+		grid-template-columns: 6.5rem 1fr;
+		gap: 0.25rem 1rem;
+		padding: 1.1rem 0;
+		border-bottom: 1px solid var(--line);
+	}
+	.date {
+		padding-top: 0.2rem;
+		font-family: var(--font-mono);
+		font-size: 0.78rem;
+		color: var(--muted);
+	}
+	a {
+		color: var(--text);
+		font-weight: 700;
+		line-height: 1.35;
+		text-decoration: none;
+	}
+	a:hover {
+		color: var(--red);
+	}
+	p {
+		margin: 0.25rem 0 0;
+		color: var(--muted);
+		font-size: 0.95rem;
+		line-height: 1.5;
+	}
+	@media (max-width: 560px) {
+		li {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
