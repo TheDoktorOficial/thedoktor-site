@@ -7,8 +7,6 @@ tags: ['tvbox', 'linux', 'armbian', 'amlogic']
 
 # 🐧 Instalando Armbian em uma TV Box
 
-![Capa — Armbian em TV Box](imagens/capa-armbian.svg)
-
 Um guia rápido para iniciar o **Armbian em uma TV Box Amlogic**, testar o hardware e, somente depois, avaliar a instalação na memória interna.
 
 > ⚠️ **Atenção:** TV Boxes aparentemente iguais podem ter placas, memórias e componentes diferentes. A imagem do sistema e o arquivo DTB precisam ser compatíveis com o hardware exato.
@@ -78,8 +76,6 @@ FDT /dtb/amlogic/meson-gxl-s905x-p212.dtb
 > 🔎 O caminho e o formato da configuração variam entre imagens. Não crie ou altere arquivos de boot por tentativa e erro.
 
 ## 🚀 5. Inicializar pelo cartão
-
-![Fluxo resumido](imagens/fluxo-instalacao.svg)
 
 1. Desligue a TV Box e desconecte a alimentação.
 2. Insira o microSD preparado.
