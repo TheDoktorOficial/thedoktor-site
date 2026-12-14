@@ -1,0 +1,9 @@
+@'
+{
+  "name": "thedoktor-site",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist"
+  }
+}
+'@ | Set-Content -Encoding UTF8 wrangler.jsonc
