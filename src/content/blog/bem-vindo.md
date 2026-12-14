@@ -3,6 +3,7 @@ title: 'Bem-vindo ao The Doktor'
 description: 'O que esperar por aqui e como publicar um novo post em poucos passos.'
 pubDate: '2026-12-14'
 tags: ['meta']
+draft: true
 ---
 
 Este é o meu cantinho para registrar projetos práticos, experimentos de infraestrutura e análises do dia a dia. O site é estático, rápido e feito para ser fácil de manter.
