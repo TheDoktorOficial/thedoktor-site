@@ -1,9 +1,9 @@
 ---
-import NewsFeed from '../components/NewsFeed.astro';
-import PostList from '../components/PostList.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { getPosts } from '../lib/posts';
+import NewsFeed from "../components/NewsFeed.astro";
+import PostList from "../components/PostList.astro";
+import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getPosts } from "../lib/posts";
 
 const posts = (await getPosts()).slice(0, 4);
 ---
@@ -15,13 +15,13 @@ const posts = (await getPosts()).slice(0, 4);
 	</section>
 
 	<div class="section-head">
-		<h2>Blog</h2>
+		<h2>Posts</h2>
 		<a href="/blog">ver todos</a>
 	</div>
 	<PostList posts={posts} />
 
 	<div class="section-head">
-		<h2>Notícias</h2>
+		<h2>Notícias RSS</h2>
 		<a href="/noticias">ver todas</a>
 	</div>
 	<NewsFeed limit={6} compact />
