@@ -1,4 +1,4 @@
-@'
+Set-Content -Path wrangler.jsonc -Encoding UTF8 -Value @'
 {
   "name": "thedoktor-site",
   "compatibility_date": "2026-12-08",
@@ -6,4 +6,3 @@
     "directory": "./dist"
   }
 }
-'@ | Set-Content -Encoding UTF8 wrangler.jsonc
