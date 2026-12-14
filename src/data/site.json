@@ -1,31 +1,10 @@
 {
-    "siteTitle": "The Doktor's Lab",
-    "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.'",
-    "nav": [
-        {
-            "label": "Início",
-            "href": "/",
-            "visible": true
-        },
-        {
-            "label": "Blog",
-            "href": "/blog",
-            "visible": true
-        },
-        {
-            "label": "Tutoriais",
-            "href": "/tutoriais",
-            "visible": true
-        },
-        {
-            "label": "Notícias",
-            "href": "/noticias",
-            "visible": true
-        },
-        {
-            "label": "Sobre",
-            "href": "/sobre",
-            "visible": true
-        }
-    ]
+  "siteTitle": "The Doktor's Lab",
+  "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.'",
+  "menu": [
+    {
+      "label": "teste",
+      "visible": false
+    }
+  ]
 }
