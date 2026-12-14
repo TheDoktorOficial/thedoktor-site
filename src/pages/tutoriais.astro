@@ -1,0 +1,44 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import Header from "../components/Header.astro";
+import siteData from "../data/site.json";
+import { getPosts } from "../lib/posts"; // ajuste o caminho se sua função getPosts estiver em outra pasta
+
+// Filtra posts que tenham a tag "tutoriais" (opcional)
+const allPosts = await getPosts();
+const tutoriais = allPosts.filter((post) =>
+    post.data.tags?.some(
+        (t) =>
+            t.toLowerCase() === "tutoriais" || t.toLowerCase() === "tutorial",
+    ),
+);
+---
+
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <BaseHead
+            title={siteData.tutoriais.title}
+            description={siteData.tutoriais.description}
+        />
+    </head>
+    <body>
+        <Header />
+        <main class="wrap">
+            <h1>{siteData.tutoriais.title}</h1>
+            <p>{siteData.tutoriais.intro}</p>
+
+            {tutoriais.length > 0 ? (
+                <ul>
+                    {tutoriais.map((post) => (
+                        <li>
+                            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+                        </li>
+                    ))}
+                </ul>
+            ) : (
+                <p>Em breve novos tutoriais por aqui.</p>
+            )}
+        </main>
+    </body>
+</html>

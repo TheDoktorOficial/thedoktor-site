@@ -27,5 +27,19 @@
             "href": "/sobre",
             "visible": true
         }
-    ]
+    ],
+    "home": {
+        "title": "Bem-vindo ao site",
+        "intro": "Aqui você encontra artigos, notícias e tutoriais."
+    },
+    "tutoriais": {
+        "title": "Tutoriais",
+        "description": "Guias passo a passo e tutoriais práticos.",
+        "intro": "Confira nossos guias detalhados:"
+    },
+    "noticias": {
+        "title": "Notícias",
+        "description": "Últimas novidades e atualizações.",
+        "intro": "Acompanhe as notícias mais recentes:"
+    }
 }
