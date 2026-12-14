@@ -1,5 +1,5 @@
 ---
-title: "Como configurar o Astro com Pages CMS"
+title: "Minha primeira postagem no blog"
 description: "Um guia rápido de teste para validar a exibição de postagens e a filtragem por tags no site."
 pubDate: 2026-12-14
 tags: ['blog', 'pessoal']
