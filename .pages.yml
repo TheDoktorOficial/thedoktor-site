@@ -1,0 +1,44 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: blog
+    label: Postagens do Blog
+    type: collection
+    path: src/content/blog
+    view:
+      fields: [ title, pubDate, draft ]
+    fields:
+      - { name: title, label: Título, type: string, required: true }
+      - { name: description, label: Descrição / Resumo, type: text }
+      - { name: pubDate, label: Data de Publicação, type: date, required: true }
+      - { name: draft, label: Rascunho (Ocultar do público), type: boolean, default: false }
+      - { name: heroImage, label: Imagem de Capa, type: image }
+      - { name: body, label: Conteúdo, type: rich-text }
+
+  - name: paginas
+    label: Páginas Fixas
+    type: collection
+    path: src/content/pages
+    fields:
+      - { name: title, label: Título da Página, type: string, required: true }
+      - { name: visible, label: Exibir no site/menu?, type: boolean, default: true }
+      - { name: order, label: Ordem no menu, type: number, default: 1 }
+      - { name: body, label: Conteúdo da Página, type: rich-text }
+
+  - name: site_config
+    label: Configurações Gerais e Menu
+    type: file
+    path: src/data/site.json
+    fields:
+      - { name: siteTitle, label: Nome do Site, type: string }
+      - { name: siteDescription, label: Descrição do Site, type: text }
+      - name: menu
+        label: Links do Menu
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Texto do Link, type: string }
+          - { name: url, label: Endereço (URL), type: string }
+          - { name: visible, label: Exibir link?, type: boolean, default: true }
