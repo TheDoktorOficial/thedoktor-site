@@ -1,6 +1,6 @@
 media:
-  input: public/images
-  output: /images
+  input: src/assets/images
+  output: ../../assets/images
 
 content:
   - name: blog
@@ -11,34 +11,38 @@ content:
       fields: [ title, pubDate, draft ]
     fields:
       - { name: title, label: Título, type: string, required: true }
-      - { name: description, label: Descrição / Resumo, type: text }
+      - { name: description, label: Descrição, type: text, required: true }
       - { name: pubDate, label: Data de Publicação, type: date, required: true }
-      - { name: draft, label: Rascunho (Ocultar do público), type: boolean, default: false }
+      - { name: updatedDate, label: Data de Atualização, type: date }
       - { name: heroImage, label: Imagem de Capa, type: image }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: draft, label: Rascunho (Ocultar do público), type: boolean, default: false }
       - { name: body, label: Conteúdo, type: rich-text }
 
-  - name: paginas
-    label: Páginas Fixas
+  - name: pages
+    label: Páginas do Site
     type: collection
     path: src/content/pages
+    view:
+      fields: [ title, visible ]
     fields:
       - { name: title, label: Título da Página, type: string, required: true }
-      - { name: visible, label: Exibir no site/menu?, type: boolean, default: true }
-      - { name: order, label: Ordem no menu, type: number, default: 1 }
+      - { name: description, label: Descrição (SEO), type: text }
+      - { name: visible, label: Página ativa/visível?, type: boolean, default: true }
       - { name: body, label: Conteúdo da Página, type: rich-text }
 
   - name: site_config
-    label: Configurações Gerais e Menu
+    label: Configurações e Menu
     type: file
     path: src/data/site.json
     fields:
-      - { name: siteTitle, label: Nome do Site, type: string }
-      - { name: siteDescription, label: Descrição do Site, type: text }
-      - name: menu
-        label: Links do Menu
+      - { name: siteTitle, label: Nome do Site, type: string, required: true }
+      - { name: siteDescription, label: Descrição Geral do Site, type: text }
+      - name: nav
+        label: Itens do Menu
         type: object
         list: true
         fields:
-          - { name: label, label: Texto do Link, type: string }
-          - { name: url, label: Endereço (URL), type: string }
-          - { name: visible, label: Exibir link?, type: boolean, default: true }
+          - { name: label, label: Nome no Menu, type: string, required: true }
+          - { name: href, label: Link (ex: /sobre), type: string, required: true }
+          - { name: visible, label: Exibir no menu?, type: boolean, default: true }

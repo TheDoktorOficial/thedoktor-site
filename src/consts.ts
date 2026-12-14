@@ -1,10 +1,5 @@
-export const SITE_TITLE = 'The Doktor';
-export const SITE_DESCRIPTION =
-	'Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.';
+import siteData from './data/site.json';
 
-export const NAV = [
-	{ href: '/blog', label: 'Blog' },
-	{ href: '/noticias', label: 'Notícias' },
-	{ href: '/sobre', label: 'Sobre' },
-	{ href: '/contato', label: 'Contato' },
-];
+export const SITE_TITLE = siteData.siteTitle;
+export const SITE_DESCRIPTION = siteData.siteDescription;
+export const NAV = siteData.nav.filter((item) => item.visible !== false);
