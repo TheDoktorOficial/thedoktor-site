@@ -3,8 +3,45 @@ media:
   output: /images
 
 content:
-    - name: pages
-    label: Páginas de Texto (Sobre, etc.)
+  - name: blog
+    label: Postagens do Blog
+    type: collection
+    path: src/content/blog
+    view:
+      fields: [ title, pubDate, draft ]
+    fields:
+      - name: title
+        label: Título
+        type: string
+        required: true
+      - name: description
+        label: Descrição
+        type: text
+        required: true
+      - name: pubDate
+        label: Data de Publicação (AAAA-MM-DD)
+        type: string
+        required: true
+      - name: updatedDate
+        label: Data de Atualização (AAAA-MM-DD)
+        type: string
+      - name: heroImage
+        label: Imagem de Capa
+        type: image
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: draft
+        label: Rascunho (Ocultar do público)
+        type: boolean
+        default: false
+      - name: body
+        label: Conteúdo
+        type: rich-text
+
+  - name: pages
+    label: Páginas do Site (Sobre, etc.)
     type: collection
     path: src/content/pages
     view:
@@ -18,15 +55,15 @@ content:
         label: Descrição (SEO)
         type: text
       - name: visible
-        label: Página ativa/visível?
+        label: Página visível ao público?
         type: boolean
         default: true
       - name: body
-        label: Conteúdo
+        label: Conteúdo da Página
         type: rich-text
 
   - name: site_config
-    label: Menu e Textos das Seções
+    label: Menu e Configurações
     type: file
     path: src/data/site.json
     fields:
@@ -35,10 +72,10 @@ content:
         type: string
         required: true
       - name: siteDescription
-        label: Descrição Geral do Site
+        label: Descrição Geral
         type: text
       - name: nav
-        label: Páginas Exibidas no Menu
+        label: Itens do Menu
         type: object
         list: true
         fields:
@@ -47,46 +84,10 @@ content:
             type: string
             required: true
           - name: href
-            label: Rota / Link
+            label: Link (ex. /sobre)
             type: string
             required: true
           - name: visible
             label: Exibir no menu?
             type: boolean
             default: true
-      - name: home
-        label: Textos da Página Inicial
-        type: object
-        fields:
-          - name: title
-            label: Título Principal
-            type: string
-          - name: intro
-            label: Texto de Introdução
-            type: text
-      - name: tutoriais
-        label: Textos da Página Tutoriais
-        type: object
-        fields:
-          - name: title
-            label: Título
-            type: string
-          - name: description
-            label: Descrição (SEO)
-            type: text
-          - name: intro
-            label: Texto Introdutório
-            type: text
-      - name: noticias
-        label: Textos da Página Notícias
-        type: object
-        fields:
-          - name: title
-            label: Título
-            type: string
-          - name: description
-            label: Descrição (SEO)
-            type: text
-          - name: intro
-            label: Texto Introdutório
-            type: text
