@@ -1,6 +1,8 @@
 media:
-  input: public/images
-  output: /images
+  - name: images
+    label: Imagens
+    input: public/images
+    output: /images
 
 content:
   - name: blog
@@ -19,12 +21,16 @@ content:
         type: text
         required: true
       - name: pubDate
-        label: Data de Publicação (AAAA-MM-DD)
-        type: string
+        label: Data de Publicação
+        type: date
+        options:
+          format: yyyy-MM-dd
         required: true
       - name: updatedDate
-        label: Data de Atualização (AAAA-MM-DD)
-        type: string
+        label: Data de Atualização
+        type: date
+        options:
+          format: yyyy-MM-dd
       - name: heroImage
         label: Imagem de Capa
         type: image
@@ -41,7 +47,7 @@ content:
         type: rich-text
 
   - name: pages
-    label: Páginas do Site (Sobre, etc.)
+    label: Páginas do Site
     type: collection
     path: src/content/pages
     view:
@@ -84,7 +90,7 @@ content:
             type: string
             required: true
           - name: href
-            label: Link (ex. /sobre)
+            label: Link
             type: string
             required: true
           - name: visible
