@@ -4,8 +4,7 @@ title: >-
   as palavras
 description: >-
   Uma análise sem spoilers sobre o thriller psicológico de estreia de Alex
-  Michaelides, sua estrutura narrativa, referências mitológicas e dilemas
-  clínicos.
+  Michaelides.
 pubDate: 2026-12-15
 updatedDate: 2026-12-15
 tags:
@@ -19,11 +18,13 @@ draft: false
 ---
 E aí Lampadinhas? Essa vai ser minha primeira resenha de livro do blog, apenas para testar o formato. Vamos ver se fica bom, se não ficar, a gente adapta e faz de outra forma.É isso, avante.
 
-Se você é fã de *thrillers* psicológicos que brincam com a sua percepção da realidade até a última página, *A Paciente Silenciosa*, livro de estreia de Alex Michaelides, precisa estar na sua lista. A premissa é simples, mas magnética: Alicia Berenson, uma pintora renomada, atira cinco vezes no rosto do marido e, a partir desse momento, nunca mais pronuncia uma única palavra. Internada em uma clínica psiquiátrica forense, ela se torna o alvo principal de Theo Faber, um psicoterapeuta determinado a fazê-la falar.
+---
 
-O grande trunfo da narrativa está na sua estrutura. O livro é construído em um formato que lembra um diário, alternando entre os relatos de Theo e as anotações antigas da própria Alicia. Essa escolha cria uma sensação de intimidade e urgência que torna a leitura viciante, conduzindo o leitor por caminhos que prendem a atenção do início ao fim e culminam em uma reviravolta bastante interessante.
+Se você é fã de *thrillers* psicológicos que brincam com a sua percepção da realidade até a última página, *A Paciente Silenciosa*, livro de estreia de Alex Michaelides, precisa estar na sua lista. A premissa é simples, mas magnética: **Alicia Berenson**, uma pintora renomada, atira cinco vezes no rosto do marido **Gabriel Berenson** e, a partir desse momento, nunca mais pronuncia uma única palavra. Internada em uma clínica psiquiátrica forense chamada **The Grove**, ela se torna o alvo principal de **Theo Faber,** um psicoterapeuta determinado a fazê-la falar.
 
-Outro ponto alto que eleva a obra acima de um simples suspense policial é o seu paralelismo cultural. O autor utiliza elementos dos mitos gregos em sua narrativa para dar profundidade e ressignificar o estado emocional de Alicia. Para quem gosta de referências literárias e mitológicas bem amarradas à trama, esse detalhe enriquece muito a experiência.
+O grande trunfo da narrativa está na sua estrutura. O livro é construído em um formato que lembra um diário, alternando entre os relatos de Theo e as anotações antigas da própria Alicia. Essa escolha cria uma sensação de intimidade que torna a leitura fascinante, conduzindo o leitor por caminhos que prendem a atenção do início ao fim e levam a uma reviravolta bastante interessante.
+
+Outro ponto alto que me atraiu naobra é o seu paralelismo cultural. O autor utiliza elementos dos mitos gregos em sua narrativa para dar profundidade e ressignificar o estado emocional de Alicia. Para quem gosta de referências literárias e mitológicas bem amarradas à trama, esse detalhe enriquece muito a experiência.
 
 No entanto, a leitura também provoca algumas reflexões e incômodos válidos. Ao acompanhar a história pela perspectiva de Theo, fica difícil enxergá-lo apenas como um profissional da saúde mental; suas atitudes invasivas e sua obsessão pelo caso o aproximam muito mais da figura de um detetive do que de um terapeuta convencional. Além disso, o próprio ambiente da clínica The Grove causa estranhamento, com uma equipe cheia de motivações excusas e um controle, no mínimo, duvidoso sobre a medicação e a gestão dos pacientes. Ao mesmo tempo, conforme conhecemos os graves problemas pessoais que Theo enfrenta fora dali, torna-se fácil compreender a raiva e o desequilíbrio que o movem, mesmo que suas escolhas sejam questionáveis.
 
