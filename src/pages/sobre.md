@@ -4,4 +4,4 @@ description: "Saiba mais sobre este projeto."
 visible: true
 ---
 
-Apenas um teste por enquanto
+Espaço dedicado a projetos práticos, infraestrutura, tecnologia e análises do dia a dia.
