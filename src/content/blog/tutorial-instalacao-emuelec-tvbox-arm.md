@@ -1,11 +1,19 @@
 ---
-title: "Como instalar o EmuELEC em uma TV Box ARM (Amlogic)"
-description: "Tutorial completo passo a passo para instalar e rodar o EmuELEC via cartão microSD ou pendrive em TV Boxes com processador Amlogic"
+title: Transformando sua TV BOX parada em uma estação de jogos retrô
+description: >-
+  Tutorial completo passo a passo para transformar sua TV BOX parada em uma
+  estação de jogos retrô
 pubDate: 2026-12-15
-tags: ["console-retrogaming", "emuelec", "tv-box", "amlogic", "retrogaming", "tutorial"]
+updatedDate: 2026-12-15
+tags:
+  - tutorial
+  - console-retrogaming
+  - emuelec
+  - tv-box
+  - amlogic
+  - retrogaming
 draft: false
 ---
-
 Instalar o **EmuELEC em uma TV Box ARM (processador Amlogic)** usando um cartão microSD ou pendrive é o método mais seguro para transformar o aparelho em um console retrô. Como o sistema roda externamente, o Android original na memória interna (eMMC) permanece intacto e livre de riscos de travamento permanente (*brick*).
 
 > **Nota de compatibilidade:** O EmuELEC oficial funciona apenas em processadores **Amlogic** compatíveis (como S905, S905X, S905W, S905X2, S905X3, S905X4 e S922X). Aparelhos com chips Rockchip ou Allwinner não são suportados pelas versões oficiais.
