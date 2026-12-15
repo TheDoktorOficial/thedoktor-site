@@ -1,45 +1,36 @@
 {
-    "siteTitle": "The Doktor's Lab",
-    "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.",
-    "nav": [
-        {
-            "label": "Início",
-            "href": "/",
-            "visible": true
-        },
-        {
-            "label": "Blog",
-            "href": "/blog",
-            "visible": true
-        },
-        {
-            "label": "Tutoriais",
-            "href": "/tutoriais",
-            "visible": true
-        },
-        {
-            "label": "Notícias",
-            "href": "/noticias",
-            "visible": true
-        },
-        {
-            "label": "Sobre",
-            "href": "/sobre",
-            "visible": true
-        }
-    ],
-    "home": {
-        "title": "Bem-vindo ao site",
-        "intro": "Aqui você encontra artigos, notícias e tutoriais."
+  "siteTitle": "The Doktor's Lab",
+  "siteDescription": "Projetos práticos, infraestrutura, tecnologia e análises do dia a dia.",
+  "nav": [
+    {
+      "label": "Início",
+      "href": "/",
+      "visible": true
     },
-    "tutoriais": {
-        "title": "Tutoriais",
-        "description": "Guias passo a passo e tutoriais práticos.",
-        "intro": "Confira nossos guias detalhados:"
+    {
+      "label": "Blog",
+      "href": "/blog",
+      "visible": true
     },
-    "noticias": {
-        "title": "Notícias",
-        "description": "Últimas novidades e atualizações.",
-        "intro": "Acompanhe as notícias mais recentes:"
+    {
+      "label": "Tutoriais",
+      "href": "/tutoriais",
+      "visible": true
+    },
+    {
+      "label": "Notícias",
+      "href": "/noticias",
+      "visible": true
+    },
+    {
+      "label": "Lista de recomendações",
+      "href": "/recomendacao",
+      "visible": true
+    },
+    {
+      "label": "Sobre",
+      "href": "/sobre",
+      "visible": true
     }
+  ]
 }
