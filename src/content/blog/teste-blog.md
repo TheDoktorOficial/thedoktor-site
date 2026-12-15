@@ -1,9 +1,6 @@
 ---
-title: Olá senhores e bem-vindos ao meu laboratório
-description: >-
-  Uma breve apresentação sobre quem sou, o que me motiva a colocar a mão na
-  massa e o que você vai encontrar neste espaço de testes, tecnologia e
-  aprendizados.
+title: Bem-vindos ao meu laboratório
+description: Uma breve apresentação.
 pubDate: 2026-12-14
 updatedDate: 2026-12-15
 tags:
