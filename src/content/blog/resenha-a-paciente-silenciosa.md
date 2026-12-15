@@ -1,9 +1,20 @@
 ---
-title: "Resenha Crítica: A Paciente Silenciosa — Quando o silêncio grita mais alto que as palavras"
-description: "Uma análise sem spoilers sobre o thriller psicológico de estreia de Alex Michaelides, sua estrutura narrativa, referências mitológicas e dilemas clínicos."
+title: >-
+  Resenha Crítica: A Paciente Silenciosa — Quando o silêncio grita mais alto que
+  as palavras
+description: >-
+  Uma análise sem spoilers sobre o thriller psicológico de estreia de Alex
+  Michaelides, sua estrutura narrativa, referências mitológicas e dilemas
+  clínicos.
 pubDate: 2026-12-15
-author: "The Doktor"
-tags: ["resenha", "livros", "thriller psicológico", "Alex Michaelides", "suspense"]
+updatedDate: 2026-12-15
+tags:
+  - blog
+  - resenha
+  - livros
+  - thriller psicológico
+  - Alex Michaelides
+  - suspense
 draft: false
 ---
 E aí Lampadinhas? Essa vai ser minha primeira resenha de livro do blog, apenas para testar o formato. Vamos ver se fica bom, se não ficar, a gente adapta e faz de outra forma.É isso, avante.
