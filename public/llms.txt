@@ -1,0 +1,13 @@
+# The Doktor's Lab
+
+> Laboratório digital focado em projetos práticos de tecnologia, infraestrutura, servidores domésticos, hardware e análises.
+
+Este arquivo orienta modelos de linguagem sobre a estrutura e os conteúdos principais do portal `thedoktor.com.br`.
+
+## Seções Principais
+
+- [Blog](https://thedoktor.com.br): Artigos aprofundados, experimentos de laboratório e análises técnicas.
+- [Tutoriais](https://thedoktor.com.br): Guias passo a passo sobre sistemas Linux, emulação, self-hosting e hardware.
+- [Notícias](https://thedoktor.com.br): Curadoria diária e resumos sobre tecnologia e infraestrutura.
+- [Lista de Recomendações](https://thedoktor.com.br): Ferramentas, softwares, hardwares e leituras recomendadas.
+- [Sobre](https://thedoktor.com.br): Informações sobre o propósito do projeto e a infraestrutura por trás do laboratório.

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Aponta os robôs diretamente para o mapa do site gerado pelo Astro
+Sitemap: https://thedoktor.com.br
