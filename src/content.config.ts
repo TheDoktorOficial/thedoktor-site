@@ -22,6 +22,16 @@ const pages = defineCollection({
 		title: z.string(),
 		description: z.string().optional(),
 		visible: z.boolean().default(true),
+		itens: z
+			.array(
+				z.object({
+					nome: z.string(),
+					categoria: z.string(),
+					descricao: z.string(),
+					link: z.string().url().optional(),
+				})
+			)
+			.optional(),
 	}),
 });
 
