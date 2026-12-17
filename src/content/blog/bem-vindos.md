@@ -8,19 +8,6 @@ tags:
   - pessoal
 draft: false
 ---
----
-
-title: "Bem-vindos ao meu laboratório"
-
-description: "Uma breve apresentação."
-
-pubDate: 2026-12-14
-
-draft: false
-
-tags: \["apresentação", "laboratório", "tecnologia", "bastidores"\]
-
----
 
 # Olá senhores e bem-vindos ao meu laboratório 🧪
 
