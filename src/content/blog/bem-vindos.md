@@ -23,7 +23,7 @@ Como este é um espaço paralelo que construo nas minhas horas livres, o ritmo p
 
  *🎬* **Curadoria e cultura:** anotações sobre livros que li, filmes e séries que assisti, e os aprendizados que tirei de cada um.
 
-Vou sempre simplificar — ou traduzir — os assuntos de forma que tanto o "iniciante" quanto o "especialista" encontrem um espaço para trocar experiências. Vocês serão meus "Lâmpadinhas", que pra quem não conhece, é o assistente do professor Pardal nas histórias do Pato Donald.🤝
+Vou sempre simplificar — ou traduzir — os assuntos de forma que tanto o "iniciante" quanto o "especialista" encontrem um espaço para trocar experiências. Vocês serão meus "Lampadinhas", que pra quem não conhece, é o assistente do professor Pardal nas histórias do Pato Donald.🤝
 
 Este blog também é um convite aberto para conversar. Se algum guia ajudar você a resolver um problema, ou se você tiver uma abordagem diferente para algo que testei por aqui, fique à vontade para mandar uma mensagem. 💬
 
