@@ -7,7 +7,7 @@ tags:
   - blog
   - pessoal
   - apresentação
-draft: true
+draft: false
 ---
 E aí, Lampadinhas, como estão? 💡
 
