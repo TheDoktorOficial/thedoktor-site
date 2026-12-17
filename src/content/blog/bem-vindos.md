@@ -30,13 +30,13 @@ Pensando nisso, decidi trazer vocês para a minha jornada de aprendizado. Aqui n
 
 Como este é um espaço paralelo que construo nas minhas horas livres, o ritmo por aqui é, digamos, pacato. O foco é sempre tentar documentar coisas úteis:
 
- *📘* \*Tutoriais e guias:\*\* ferramentas, impressão 3D e experimentos de bancada.
+ *📘* **Tutoriais e guias:** ferramentas, impressão 3D e experimentos de bancada.
 
- *⚙️* \*Bastidores reais:\*\* relatos sinceros sobre o meu percurso em cada projeto (o que funcionou de primeira e onde tive que "dar meus pulos").
+ *⚙️* **Bastidores reais:** relatos sinceros sobre o meu percurso em cada projeto (o que funcionou de primeira e onde tive que "dar meus pulos").
 
- *🎬* \*Curadoria e cultura:\*\* anotações sobre livros que li, filmes e séries que assisti, e os aprendizados que tirei de cada um.
+ *🎬* **Curadoria e cultura:** anotações sobre livros que li, filmes e séries que assisti, e os aprendizados que tirei de cada um.
 
-Vou sempre simplificar — ou traduzir — os assuntos de forma que tanto o "iniciante" quanto o "especialista" encontrem um espaço para trocar experiências. 🤝
+Vou sempre simplificar — ou traduzir — os assuntos de forma que tanto o "iniciante" quanto o "especialista" encontrem um espaço para trocar experiências. Vocês serão meus "Lâmpadinhas", que pra quem não conhece, é o assistente do professor Pardal nas histórias do Pato Donald.🤝
 
 Este blog também é um convite aberto para conversar. Se algum guia ajudar você a resolver um problema, ou se você tiver uma abordagem diferente para algo que testei por aqui, fique à vontade para mandar uma mensagem. 💬
 
