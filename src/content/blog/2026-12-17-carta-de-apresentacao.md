@@ -1,6 +1,6 @@
 ---
 title: Carta de apresentação
-description: Me apresentando ao mundo
+description: Hello World!! 😁
 pubDate: 2026-12-16
 updatedDate: 2026-12-16
 tags:
