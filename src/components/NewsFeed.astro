@@ -38,7 +38,7 @@ const stampFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeS
 				</div>
 			)}
 
-			<ul class="news">
+			<ul class:list={['news', { compact }]}>
 				{items.map((item) => (
 					<li data-source={item.source}>
 						<a class="card" href={item.url} target="_blank" rel="noopener noreferrer">
@@ -203,6 +203,52 @@ const stampFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeS
 	}
 	.card:hover .read {
 		color: var(--accent);
+	}
+	.news.compact {
+		gap: 0;
+		padding: 0.25rem 1.35rem;
+		border: 1px solid var(--line);
+		border-radius: var(--radius);
+		background: var(--bg-elevated);
+	}
+	.news.compact li {
+		border-bottom: 1px solid var(--line);
+	}
+	.news.compact li:last-child {
+		border-bottom: 0;
+	}
+	.news.compact .card {
+		display: block;
+		padding: 0.95rem 0.25rem;
+		border: 0;
+		border-radius: 0;
+		background: transparent;
+		transform: none;
+	}
+	.news.compact .card:hover {
+		background: transparent;
+		transform: none;
+	}
+	.news.compact .meta {
+		flex-direction: row;
+		align-items: center;
+		gap: 0.65rem;
+		margin-bottom: 0.25rem;
+	}
+	.news.compact .source {
+		padding: 0;
+		border: 0;
+		background: transparent;
+		font-size: 0.72rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+	}
+	.news.compact .title {
+		font-size: 0.98rem;
+		line-height: 1.38;
+	}
+	.news.compact .read {
+		display: none;
 	}
 	@media (max-width: 720px) {
 		.card {

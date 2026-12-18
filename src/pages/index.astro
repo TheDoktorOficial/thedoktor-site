@@ -151,22 +151,22 @@ const posts = (await getPosts()).slice(0, 4);
 	.home-col .section-head {
 		margin-top: 0;
 	}
-	.home-col :global(.card) {
+	.home-col :global(.posts .card) {
 		grid-template-columns: 1fr auto;
 		gap: 0.45rem 1rem;
 		padding: 1.15rem 1.3rem;
 	}
-	.home-col :global(.meta) {
+	.home-col :global(.posts .meta) {
 		grid-column: 1 / -1;
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
 		width: 100%;
 	}
-	.home-col :global(.body) {
+	.home-col :global(.posts .body) {
 		grid-column: 1;
 	}
-	.home-col :global(.read) {
+	.home-col :global(.posts .read) {
 		grid-column: 2;
 		align-self: end;
 	}
