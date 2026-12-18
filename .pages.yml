@@ -64,10 +64,30 @@ content:
         label: Página visível ao público?
         type: boolean
         default: true
+      - name: itens
+        label: Itens / Recomendações
+        type: object
+        list: true
+        fields:
+          - name: nome
+            label: Nome
+            type: string
+            required: true
+          - name: categoria
+            label: Categoria
+            type: string
+            required: true
+          - name: descricao
+            label: Descrição
+            type: text
+          - name: link
+            label: Link
+            type: string
+            required: true
       - name: body
         label: Conteúdo da Página
         type: rich-text
-
+        
   - name: site_config
     label: Menu e Configurações
     type: file
