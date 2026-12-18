@@ -1,5 +1,6 @@
 ---
-import logo from '../assets/TheDoktor-logo.svg';
+import logoDark from '../assets/TheDoktor-logo.svg';
+import logoLight from '../assets/TheDoktor-logo-claro.png';
 import { NAV, SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
 import ThemeToggle from './ThemeToggle.astro';
@@ -9,7 +10,8 @@ import ThemeToggle from './ThemeToggle.astro';
 	<div class="wrap bar">
 		<a class="brand" href="/" aria-label={SITE_TITLE}>
 			<span class="logo-frame">
-				<img src={logo.src} alt="" width="44" height="44" decoding="async" />
+				<img class="logo-dark" src={logoDark.src} alt="" width="44" height="44" decoding="async" />
+				<img class="logo-light" src={logoLight.src} alt="" width="44" height="44" decoding="async" />
 			</span>
 			<span class="brand-name">{SITE_TITLE}</span>
 		</a>

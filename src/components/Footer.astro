@@ -1,5 +1,6 @@
 ---
-import logo from '../assets/TheDoktor-logo.svg';
+import logoDark from '../assets/TheDoktor-logo.svg';
+import logoLight from '../assets/TheDoktor-logo-claro.png';
 import { SITE_TITLE } from '../consts';
 
 const year = new Date().getFullYear();
@@ -8,7 +9,8 @@ const year = new Date().getFullYear();
 <footer>
 	<div class="wrap row">
 		<a class="foot-brand" href="/">
-			<img src={logo.src} alt="" width="26" height="26" loading="lazy" decoding="async" />
+			<img class="logo-dark" src={logoDark.src} alt="" width="26" height="26" loading="lazy" decoding="async" />
+			<img class="logo-light" src={logoLight.src} alt="" width="26" height="26" loading="lazy" decoding="async" />
 			<span>&copy; {year} {SITE_TITLE}</span>
 		</a>
 		<nav aria-label="Rodapé">

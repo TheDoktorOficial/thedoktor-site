@@ -68,11 +68,15 @@ html[data-theme='light'] body {
 	);
 }
 
-/* Mantém a logo legível no modo claro preservando o tom ciano */
-html[data-theme='light'] .logo-frame img,
-html[data-theme='light'] .hero-mark img,
-html[data-theme='light'] .foot-brand img {
-	filter: invert(1) hue-rotate(180deg);
+/* Alterna entre a logo escura (SVG) e a logo clara (PNG) conforme o tema */
+.logo-light {
+	display: none !important;
+}
+html[data-theme='light'] .logo-dark {
+	display: none !important;
+}
+html[data-theme='light'] .logo-light {
+	display: block !important;
 }
 
 *,

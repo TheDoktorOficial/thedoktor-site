@@ -1,5 +1,6 @@
 ---
-import logo from '../assets/TheDoktor-logo.svg';
+import logoDark from '../assets/TheDoktor-logo.svg';
+import logoLight from '../assets/TheDoktor-logo-claro.png';
 import NewsFeed from '../components/NewsFeed.astro';
 import PostList from '../components/PostList.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
@@ -22,7 +23,8 @@ const posts = (await getPosts()).slice(0, 4);
 		</div>
 		<div class="hero-mark" aria-hidden="true">
 			<div class="glow"></div>
-			<img src={logo.src} alt="" width="240" height="240" decoding="async" />
+			<img class="logo-dark" src={logoDark.src} alt="" width="240" height="240" decoding="async" />
+			<img class="logo-light" src={logoLight.src} alt="" width="240" height="240" decoding="async" />
 		</div>
 	</section>
 
