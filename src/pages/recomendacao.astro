@@ -1,10 +1,10 @@
 ---
-import { getEntry, render } from 'astro:content';
-import BaseLayout from '../layouts/BaseLayout.astro';
+import { getEntry, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
 
-const entry = await getEntry('pages', 'recomendacao');
+const entry = await getEntry("pages", "recomendacao");
 if (!entry) {
-	throw new Error('Arquivo src/content/pages/recomendacao.md não encontrado');
+	throw new Error("Arquivo src/content/pages/recomendacao.md não encontrado");
 }
 
 const { Content } = await render(entry);
@@ -12,7 +12,7 @@ const itens = entry.data.itens ?? [];
 const categorias = [...new Set(itens.map((item) => item.categoria))];
 ---
 
-<BaseLayout title={entry.data.title} description={entry.data.description ?? ''}>
+<BaseLayout title={entry.data.title} description={entry.data.description ?? ""}>
 	<section class="page-head">
 		<span class="eyebrow">Curadoria</span>
 		<h1>Lista de recomendações</h1>
@@ -22,53 +22,55 @@ const categorias = [...new Set(itens.map((item) => item.categoria))];
 	</section>
 
 	<div class="categories">
-		{
-			categorias.map((categoria) => {
-				const group = itens.filter((item) => item.categoria === categoria);
-				return (
-					<section class="category">
-						<div class="section-head">
-							<h2>{categoria}</h2>
-							<span class="count">{group.length} itens</span>
-						</div>
-						<ul class="items">
-							{group.map((item) => (
-								<li>
-									{item.link ? (
-										<a
-											class="card"
-											href={item.link}
-											target="_blank"
-											rel="noopener noreferrer"
-										>
-											<div class="body">
-												<span class="name">{item.nome}</span>
-												{item.descricao && <p>{item.descricao}</p>}
-											</div>
-											<span class="cta">Ver link &nearr;</span>
-										</a>
-									) : (
-										<div class="card static">
-											<div class="body">
-												<span class="name">{item.nome}</span>
-												{item.descricao && <p>{item.descricao}</p>}
-											</div>
+		{categorias.map((categoria) => {
+			const group = itens.filter((item) => item.categoria === categoria);
+			return (
+				<section class="category">
+					<div class="section-head">
+						<h2>{categoria}</h2>
+						<span class="count">{group.length} itens</span>
+					</div>
+					<ul class="items">
+						{group.map((item) => (
+							<li>
+								{item.link ? (
+									<a
+										class="card"
+										href={item.link}
+										target="_blank"
+										rel="noopener noreferrer"
+									>
+										<div class="body">
+											<span class="name">
+												{item.nome}
+											</span>
+											{item.descricao && (
+												<p>{item.descricao}</p>
+											)}
 										</div>
-									)}
-								</li>
-							))}
-						</ul>
-					</section>
-				);
-			})
-		}
+										<span class="cta">
+											Ver link &nearr;
+										</span>
+									</a>
+								) : (
+									<div class="card static">
+										<div class="body">
+											<span class="name">
+												{item.nome}
+											</span>
+											{item.descricao && (
+												<p>{item.descricao}</p>
+											)}
+										</div>
+									</div>
+								)}
+							</li>
+						))}
+					</ul>
+				</section>
+			);
+		})}
 	</div>
-
-	<p class="disclosure">
-		Alguns links desta página podem ser links de afiliados. Comprando por eles, você ajuda a manter
-		o projeto sem nenhum custo adicional. Saiba mais na{' '}
-		<a href="/privacidade">Política de Privacidade</a>.
-	</p>
 </BaseLayout>
 
 <style>
