@@ -33,8 +33,8 @@
 
 	--font-body: var(--font-atkinson), system-ui, -apple-system, 'Segoe UI', sans-serif;
 	--font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, monospace;
-	--measure: 54rem;
-	--prose-measure: 44rem;
+	--measure: 76rem;
+	--prose-measure: 52rem;
 
 	color-scheme: dark;
 }
@@ -83,7 +83,7 @@ main {
 }
 
 .wrap {
-	width: min(100% - 2.5rem, var(--measure));
+	width: min(100% - 3rem, var(--measure));
 	margin-inline: auto;
 }
 

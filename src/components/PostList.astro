@@ -21,9 +21,11 @@ const { posts } = Astro.props;
 							<FormattedDate date={post.data.pubDate} short />
 							{post.data.tags?.[0] && <span class="tag">{post.data.tags[0]}</span>}
 						</span>
-						<span class="title">{post.data.title}</span>
-						<p>{post.data.description}</p>
-						<span class="read">Ler artigo &rarr;</span>
+						<div class="body">
+							<span class="title">{post.data.title}</span>
+							<p>{post.data.description}</p>
+						</div>
+						<span class="read">Ler &rarr;</span>
 					</a>
 				</li>
 			))}
@@ -34,17 +36,18 @@ const { posts } = Astro.props;
 <style>
 	.posts {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
-		gap: 1rem;
+		grid-template-columns: 1fr;
+		gap: 0.75rem;
 		margin: 0;
 		padding: 0;
 		list-style: none;
 	}
 	.card {
-		display: flex;
-		flex-direction: column;
-		height: 100%;
-		padding: 1.3rem 1.35rem;
+		display: grid;
+		grid-template-columns: 9rem 1fr auto;
+		align-items: center;
+		gap: 0.65rem 1.75rem;
+		padding: 1.25rem 1.5rem;
 		border: 1px solid var(--line);
 		border-radius: var(--radius);
 		background: var(--bg-elevated);
@@ -58,15 +61,14 @@ const { posts } = Astro.props;
 	.card:hover {
 		border-color: var(--line-strong);
 		background: var(--surface);
-		transform: translateY(-2px);
+		transform: translateY(-1px);
 		color: inherit;
 	}
 	.meta {
 		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: 0.75rem;
-		margin-bottom: 0.65rem;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.4rem;
 		font-family: var(--font-mono);
 		font-size: 0.75rem;
 		color: var(--muted);
@@ -78,6 +80,10 @@ const { posts } = Astro.props;
 		background: var(--accent-dim);
 		color: var(--accent-soft);
 		font-size: 0.7rem;
+		line-height: 1.4;
+	}
+	.body {
+		min-width: 0;
 	}
 	.title {
 		display: block;
@@ -92,19 +98,35 @@ const { posts } = Astro.props;
 		color: var(--accent-soft);
 	}
 	p {
-		margin: 0.5rem 0 1.1rem;
+		margin: 0.3rem 0 0;
 		color: var(--muted);
-		font-size: 0.93rem;
+		font-size: 0.94rem;
 		line-height: 1.55;
-		flex: 1;
 	}
 	.read {
 		font-family: var(--font-mono);
-		font-size: 0.75rem;
+		font-size: 0.78rem;
 		color: var(--slate);
+		white-space: nowrap;
 		transition: color 0.18s ease;
 	}
 	.card:hover .read {
 		color: var(--accent);
+	}
+	@media (max-width: 720px) {
+		.card {
+			grid-template-columns: 1fr;
+			gap: 0.5rem;
+			padding: 1.15rem 1.25rem;
+		}
+		.meta {
+			flex-direction: row;
+			align-items: center;
+			justify-content: space-between;
+			width: 100%;
+		}
+		.read {
+			margin-top: 0.25rem;
+		}
 	}
 </style>
