@@ -3,21 +3,26 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const blog = defineCollection({
-	loader: glob({ base: './src/content/blog', pattern: '**/*.{md,mdx}' }),
-	schema: ({ image }) =>
-		z.object({
-			title: z.string(),
-			description: z.string(),
-			pubDate: z.coerce.date(),
-			updatedDate: z.coerce.date().optional(),
-			heroImage: z.optional(image()),
-			tags: z.array(z.string()).default([]),
-			draft: z.boolean().default(false),
-		}),
+	loader: glob({
+		base: './src/content/blog',
+		pattern: '**/*.{md,mdx}',
+	}),
+	schema: z.object({
+		title: z.string(),
+		description: z.string(),
+		pubDate: z.coerce.date(),
+		updatedDate: z.coerce.date().optional(),
+		heroImage: z.string().optional(),
+		tags: z.array(z.string()).default([]),
+		draft: z.boolean().default(false),
+	}),
 });
 
 const pages = defineCollection({
-	loader: glob({ base: './src/content/pages', pattern: '**/*.{md,mdx}' }),
+	loader: glob({
+		base: './src/content/pages',
+		pattern: '**/*.{md,mdx}',
+	}),
 	schema: z.object({
 		title: z.string(),
 		description: z.string().optional(),
@@ -27,8 +32,8 @@ const pages = defineCollection({
 				z.object({
 					nome: z.string(),
 					categoria: z.string(),
-					descricao: z.string(),
-					link: z.string().url().optional(),
+					descricao: z.string().optional(),
+					link: z.string(),
 				})
 			)
 			.optional(),
