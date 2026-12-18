@@ -1,46 +1,72 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE } from '../consts';
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE_TITLE } from "../consts";
 ---
 
-<BaseLayout title="Sobre" description={`Sobre o projeto ${SITE_TITLE}.`}>
+<BaseLayout
+	title="Sobre"
+	description={`Conheça o ${SITE_TITLE} e quem está por trás dos projetos de homelab, infraestrutura, eletrônica e mecânica de garagem.`}
+>
 	<article class="prose">
 		<h1>Sobre</h1>
 		<p class="lead">
-			O {SITE_TITLE} é um espaço independente dedicado a projetos práticos, infraestrutura,
-			tecnologia, tutoriais e análises do dia a dia.
+			Configurando serviços no homelab, desmontando carros na garagem e
+			tentando não sobrar parafuso no final. Um diário de testes pra quem
+			curte colocar a mão na massa.
 		</p>
 
-		<h2>O que você encontra aqui</h2>
-		<ul>
-			<li>
-				<strong>Tutoriais e projetos práticos:</strong> guias passo a passo testados na prática,
-				como instalação de sistemas Linux em hardware alternativo, servidores domésticos e
-				automação.
-			</li>
-			<li>
-				<strong>Blog e resenhas:</strong> reflexões, aprendizados técnicos e resenhas de livros e
-				ferramentas.
-			</li>
-			<li>
-				<strong>Notícias de tecnologia:</strong> curadoria rápida para acompanhar o que importa no
-				mundo da tecnologia.
-			</li>
-			<li>
-				<strong>Recomendações:</strong> lista enxuta de itens e recursos que realmente uso e
-				indico.
-			</li>
-		</ul>
+		<h2>Quem está por trás do {SITE_TITLE}</h2>
+		<p>E aí, Lampadinhas, como estão? 💡</p>
+		<p>
+			Me chamo Gabriel e tenho 29 anos. Me formei como Técnico em
+			Informática pelo IFMS no ensino médio e sou graduado pela mesma
+			instituição em Tecnologia em Sistemas para Internet (sim, sou
+			apaixonado pela instituição 😂).
+		</p>
+		<p>
+			Atualmente trabalho como técnico de TI dando suporte a usuários e à
+			infraestrutura de rede. Não sou uma pessoa que gosta muito da área
+			de programação, mas, em compensação, adoro a parte de infraestrutura
+			— e vocês vão notar isso pelos posts do blog.
+		</p>
+
+		<h3>Engenharia das coisas, esportes e garagem 🔧</h3>
+		<p>
+			Adoro a “engenharia das coisas” e é por isso que tenho um interesse
+			muito grande em eletrônica, elétrica e mecânica também.
+		</p>
+		<p>
+			Gosto de futebol, vôlei, judô, jiu-jitsu e automobilismo no geral,
+			apesar de não ser muito bom com esportes (fiquei bem sedentário por
+			conta da TI 😅). Também gosto de ler, mas estou um pouco parado
+			ultimamente, lendo deveras lento. Então não esperem tantas resenhas
+			de livros, apesar de eu postar uma de vez em nunca.
+		</p>
+		<p>
+			Como eu disse antes, gosto de mecânica e tenho uma Saveiro e uma D20
+			que são meus verdadeiros “laboratórios sobre rodas”. Histórias sobre
+			trocas de bicos, velas, bobinas, testes de multimídia e afins com
+			certeza vão aparecer por aqui também.
+		</p>
+
+		<h3>Nos próximos capítulos… 🚀</h3>
+		<p>
+			Além da garagem, vou postar vários tutoriais de aplicações e
+			serviços que configuro no meu homelab por pura curiosidade. E acho
+			que é isso, Lampadinhas! 💡 O que vocês gostam de desmontar ou
+			testar nas horas vagas? Puxem uma cadeira e vamos conversar! 💬
+		</p>
 
 		<h2>Transparência e contato</h2>
 		<p>
-			Todo o conteúdo é produzido de forma independente e com foco em clareza e utilidade real.
-			Para conhecer como lidamos com cookies, publicidade e links de afiliados, consulte nossa{' '}
+			Todo o conteúdo é produzido de forma independente e com foco em
+			clareza e utilidade real. Para conhecer como lidamos com cookies,
+			publicidade e links de afiliados, consulte nossa{" "}
 			<a href="/privacidade">Política de Privacidade</a>.
 		</p>
 		<p>
-			Tem alguma dúvida, sugestão de pauta ou encontrou algum erro em um tutorial? Fale com a
-			gente pela <a href="/contato">página de contato</a>.
+			Tem alguma dúvida, sugestão de pauta ou encontrou algum erro em um
+			tutorial? Fale comigo pela <a href="/contato">página de contato</a>.
 		</p>
 	</article>
 </BaseLayout>

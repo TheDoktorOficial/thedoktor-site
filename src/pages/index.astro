@@ -11,22 +11,44 @@ const posts = (await getPosts()).slice(0, 4);
 ---
 
 <BaseLayout>
-	<!--<section class="hero">
+	<section class="hero">
 		<div class="hero-copy">
 			<span class="eyebrow">Blog · Tutoriais · Tecnologia</span>
 			<h1>{SITE_TITLE}</h1>
-			<p class="lead">{SITE_DESCRIPTION}</p>
+			<p class="lead">
+				Configurando serviços no homelab, desmontando carros na garagem
+				e tentando não sobrar parafuso no final. Um diário de testes pra
+				quem curte colocar a mão na massa.
+			</p>
 			<div class="actions">
-				<a class="btn primary" href="/blog">Explorar posts</a>
-				<a class="btn ghost" href="/noticias">Notícias de tecnologia</a>
+				<a class="btn primary" href="/blog">
+					Explorar posts
+				</a>
+				<a class="btn ghost" href="/noticias">
+					Notícias de tecnologia
+				</a>
 			</div>
 		</div>
 		<div class="hero-mark" aria-hidden="true">
 			<div class="glow"></div>
-			<img class="logo-dark" src={logoDark.src} alt="" width="240" height="240" decoding="async" />
-			<img class="logo-light" src={logoLight.src} alt="" width="240" height="240" decoding="async" />
+			<img
+				class="logo-dark"
+				src={logoDark.src}
+				alt=""
+				width="240"
+				height="240"
+				decoding="async"
+			/>
+			<img
+				class="logo-light"
+				src={logoLight.src}
+				alt=""
+				width="240"
+				height="240"
+				decoding="async"
+			/>
 		</div>
-	</section> -->
+	</section>
 
 	<div class="home-grid">
 		<section class="home-col">
