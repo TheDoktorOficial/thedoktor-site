@@ -21,6 +21,15 @@ const { title, description, image } = Astro.props;
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="theme-color" content="#080a0e" />
+<script is:inline>
+	(function () {
+		const match = document.cookie.match(/(?:^|;\s*)theme=(light|dark)/);
+		const theme = match ? match[1] : 'dark';
+		document.documentElement.dataset.theme = theme;
+		const meta = document.querySelector('meta[name="theme-color"]');
+		if (meta && theme === 'light') meta.setAttribute('content', '#f6f8fa');
+	})();
+</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="sitemap" href="/sitemap-index.xml" />
 <link

@@ -2,6 +2,7 @@
 import logo from '../assets/TheDoktor-logo.svg';
 import { NAV, SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
+import ThemeToggle from './ThemeToggle.astro';
 ---
 
 <header>
@@ -14,6 +15,7 @@ import HeaderLink from './HeaderLink.astro';
 		</a>
 		<nav aria-label="Principal">
 			{NAV.map((item) => <HeaderLink href={item.href}>{item.label}</HeaderLink>)}
+			<ThemeToggle />
 		</nav>
 	</div>
 </header>

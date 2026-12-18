@@ -107,6 +107,10 @@ const posts = (await getPosts()).slice(0, 4);
 		color: #06090d;
 		box-shadow: 0 6px 26px rgba(6, 209, 252, 0.34);
 	}
+	:global(html[data-theme='light']) .btn.primary,
+	:global(html[data-theme='light']) .btn.primary:hover {
+		color: #ffffff;
+	}
 	.btn.ghost {
 		background: var(--surface);
 		color: var(--text-soft);

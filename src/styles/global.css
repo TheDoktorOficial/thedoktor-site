@@ -39,6 +39,42 @@
 	color-scheme: dark;
 }
 
+:root[data-theme='light'] {
+	--bg: #f6f8fa;
+	--bg-elevated: #ffffff;
+	--surface: #edf1f5;
+	--surface-hover: #e4ebf2;
+
+	--text: #0f172a;
+	--text-soft: #334155;
+	--muted: #526277;
+	--slate: #64748b;
+
+	--line: rgba(15, 23, 42, 0.12);
+	--line-strong: rgba(2, 132, 168, 0.45);
+
+	--accent: #0284a8;
+	--accent-soft: #036988;
+	--accent-dim: rgba(6, 209, 252, 0.14);
+
+	color-scheme: light;
+}
+
+html[data-theme='light'] body {
+	background-image: radial-gradient(
+		60rem 28rem at 50% -10rem,
+		rgba(6, 209, 252, 0.12),
+		transparent 70%
+	);
+}
+
+/* Mantém a logo legível no modo claro preservando o tom ciano */
+html[data-theme='light'] .logo-frame img,
+html[data-theme='light'] .hero-mark img,
+html[data-theme='light'] .foot-brand img {
+	filter: invert(1) hue-rotate(180deg);
+}
+
 *,
 *::before,
 *::after {
@@ -302,7 +338,7 @@ a:hover {
 	letter-spacing: 0.06em;
 }
 
-/* Força tema escuro do Shiki em todo o site */
+/* Tema do Shiki acompanhando modo escuro e modo claro */
 .astro-code,
 .astro-code span {
 	color: var(--shiki-dark) !important;
@@ -310,6 +346,14 @@ a:hover {
 	font-style: var(--shiki-dark-font-style) !important;
 	font-weight: var(--shiki-dark-font-weight) !important;
 	text-decoration: var(--shiki-dark-text-decoration) !important;
+}
+
+html[data-theme='light'] .astro-code,
+html[data-theme='light'] .astro-code span {
+	color: var(--shiki-light) !important;
+	font-style: var(--shiki-light-font-style) !important;
+	font-weight: var(--shiki-light-font-weight) !important;
+	text-decoration: var(--shiki-light-text-decoration) !important;
 }
 
 .sr-only {
