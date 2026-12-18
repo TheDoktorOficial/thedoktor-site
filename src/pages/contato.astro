@@ -1,11 +1,32 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../consts';
 ---
 
-<BaseLayout title="Contato" description="Entre em contato.">
-	<h1>Contato</h1>
-	<p>
-		Para dúvidas, parcerias ou sugestões, envie um e-mail para:
-		<a href="mailto:contato@thedoktor.com.br"><strong>contato@thedoktor.com.br</strong></a>
-	</p>
+<BaseLayout title="Contato" description={`Entre em contato com o ${SITE_TITLE}.`}>
+	<article class="prose">
+		<h1>Contato</h1>
+		<p class="lead">
+			Dúvidas sobre algum tutorial, sugestões de temas, correções ou propostas de parceria? Envie
+			uma mensagem.
+		</p>
+
+		<p>
+			E-mail direto:{' '}
+			<a href="mailto:contato@thedoktor.com.br"><strong>contato@thedoktor.com.br</strong></a>
+		</p>
+
+		<h2>Assuntos bem-vindos</h2>
+		<ul>
+			<li>Dúvidas técnicas relacionadas aos artigos e tutoriais publicados.</li>
+			<li>Sugestões de pautas, ferramentas ou projetos para abordar no site.</li>
+			<li>Correções, atualizações ou relato de links quebrados.</li>
+			<li>Assuntos relacionados à privacidade, publicidade ou parcerias editoriais.</li>
+		</ul>
+
+		<p>
+			Costumo responder em alguns dias úteis. Para informações sobre como tratamos dados enviados
+			por e-mail, consulte a <a href="/privacidade">Política de Privacidade</a>.
+		</p>
+	</article>
 </BaseLayout>

@@ -1,14 +1,121 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../consts';
+
+const lastUpdated = '18 de dezembro de 2026';
 ---
 
 <BaseLayout
 	title="Política de Privacidade"
-	description="Política de privacidade e divulgação de afiliados."
+	description={`Política de privacidade, uso de cookies, anúncios de terceiros e divulgação de afiliados do ${SITE_TITLE}.`}
 >
-	<h1>Política de Privacidade</h1>
-	<p>
-		Este site participa de programas de afiliados e pode receber comissões por compras
-		qualificadas feitas através dos links indicados, sem custo adicional para o leitor.
-	</p>
+	<article class="prose">
+		<h1>Política de Privacidade</h1>
+		<p class="lead">
+			Esta política explica como o {SITE_TITLE} coleta, utiliza e protege informações durante a
+			navegação, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e
+			boas práticas internacionais de privacidade.
+		</p>
+		<p><small>Última atualização: {lastUpdated}.</small></p>
+
+		<h2>1. Dados coletados</h2>
+		<p>
+			O {SITE_TITLE} é um site de conteúdo editorial e não exige cadastro para leitura. Dados
+			pessoais só são recebidos quando você opta por entrar em contato diretamente por e-mail.
+		</p>
+		<p>
+			Assim como a maioria dos sites, informações técnicas básicas (como endereço IP, tipo de
+			navegador, dispositivo, páginas acessadas e horário de visita) podem ser registradas pelo
+			provedor de hospedagem ou por serviços de terceiros descritos abaixo para fins de segurança,
+			estatística e exibição de anúncios.
+		</p>
+
+		<h2>2. Cookies e tecnologias semelhantes</h2>
+		<p>
+			Cookies são pequenos arquivos armazenados no seu navegador que ajudam o site e seus parceiros
+			a lembrar preferências e melhorar a experiência de leitura. Você pode bloquear ou apagar
+			cookies a qualquer momento nas configurações do seu navegador ou por meio da janela de
+			gerenciamento de consentimento exibida no site quando aplicável.
+		</p>
+
+		<h2>3. Publicidade de terceiros e Google AdSense</h2>
+		<p>
+			Este site pode exibir anúncios fornecidos pelo <strong>Google AdSense</strong> e por outros
+			fornecedores de publicidade de terceiros.
+		</p>
+		<ul>
+			<li>
+				Terceiros, incluindo o Google, utilizam cookies (como o cookie DART / DoubleClick) para
+				veicular anúncios com base nas visitas anteriores do usuário a este ou a outros sites na
+				internet.
+			</li>
+			<li>
+				Com o uso de cookies de publicidade, o Google e seus parceiros podem exibir anúncios
+				relevantes conforme sua navegação.
+			</li>
+			<li>
+				Você pode desativar a publicidade personalizada acessando as{' '}
+				<a
+					href="https://adssettings.google.com/"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Configurações de anúncios do Google
+				</a>
+				.
+			</li>
+			<li>
+				Também é possível desativar cookies de outros fornecedores de publicidade em{' '}
+				<a
+					href="https://www.aboutads.info/choices/"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					aboutads.info/choices
+				</a>
+				.
+			</li>
+			<li>
+				Para saber mais sobre como o Google utiliza dados em sites parceiros, consulte a{' '}
+				<a
+					href="https://policies.google.com/technologies/ads"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Política de Privacidade e Termos do Google para Anúncios
+				</a>
+				.
+			</li>
+		</ul>
+
+		<h2>4. Consentimento de cookies (LGPD / GDPR)</h2>
+		<p>
+			Para visitantes de regiões onde o consentimento prévio é exigido ou recomendado (como a União
+			Europeia, o Reino Unido e o Brasil), utilizamos uma plataforma de gerenciamento de
+			consentimento (CMP) para registrar e respeitar suas escolhas sobre o uso de cookies e
+			personalização de anúncios.
+		</p>
+
+		<h2>5. Links de afiliados</h2>
+		<p>
+			Este site participa de programas de afiliados e pode receber comissões por compras
+			qualificadas realizadas através dos links indicados, sem custo adicional para o leitor. As
+			recomendações refletem exclusivamente critérios editoriais independentes.
+		</p>
+
+		<h2>6. Direitos do titular (LGPD)</h2>
+		<p>
+			Nos termos da LGPD, você tem direito a confirmar a existência de tratamento de dados,
+			solicitar acesso, correção ou eliminação de dados eventualmente fornecidos, e revogar
+			consentimentos quando aplicável.
+		</p>
+
+		<h2>7. Contato</h2>
+		<p>
+			Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de dados, entre em
+			contato pelo e-mail{' '}
+			<a href="mailto:contato@thedoktor.com.br"><strong>contato@thedoktor.com.br</strong></a> ou
+			pela <a href="/contato">página de contato</a>.
+		</p>
+	</article>
 </BaseLayout>

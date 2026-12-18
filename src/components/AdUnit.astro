@@ -1,0 +1,72 @@
+---
+import { ADSENSE_CLIENT_ID } from '../consts';
+
+interface Props {
+	slot: string;
+	format?: 'auto' | 'fluid' | 'rectangle' | 'horizontal' | 'vertical';
+	responsive?: boolean;
+	class?: string;
+}
+
+const { slot, format = 'auto', responsive = true, class: className = '' } = Astro.props;
+---
+
+{
+	ADSENSE_CLIENT_ID && slot && (
+		<aside class={`ad-unit ${className}`} aria-label="Publicidade">
+			<span class="ad-label">Publicidade</span>
+			<ins
+				class="adsbygoogle"
+				style="display:block"
+				data-ad-client={ADSENSE_CLIENT_ID}
+				data-ad-slot={slot}
+				data-ad-format={format}
+				data-full-width-responsive={responsive ? 'true' : 'false'}
+			/>
+		</aside>
+	)
+}
+
+{
+	ADSENSE_CLIENT_ID && slot && (
+		<script is:inline>
+			function initAds() {
+				document.querySelectorAll('ins.adsbygoogle').forEach(function (el) {
+					if (el.getAttribute('data-adsbygoogle-status') === 'done') return;
+					try {
+						(window.adsbygoogle = window.adsbygoogle || []).push({});
+					} catch (e) {
+						// Ignora erro se o bloco já tiver sido inicializado ou bloqueado
+					}
+				});
+			}
+
+			if (document.readyState === 'loading') {
+				document.addEventListener('DOMContentLoaded', initAds, { once: true });
+			} else {
+				initAds();
+			}
+			// Suporte caso <ClientRouter /> (ViewTransitions) seja ativado no futuro
+			document.addEventListener('astro:page-load', initAds);
+		</script>
+	)
+}
+
+<style>
+	.ad-unit {
+		margin-block: 2rem;
+		padding-block: 0.75rem;
+		border-top: 1px solid var(--line);
+		border-bottom: 1px solid var(--line);
+		text-align: center;
+	}
+	.ad-label {
+		display: block;
+		margin-bottom: 0.5rem;
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: var(--muted);
+	}
+</style>

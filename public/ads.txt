@@ -1,0 +1,3 @@
+# Google AdSense ads.txt
+# Substitua pub-0000000000000000 pelo seu ID de editor (sem o prefixo "ca-") e remova o "#" da linha abaixo:
+google.com, pub-7276131947168267, DIRECT, f08c47fec0942fa0

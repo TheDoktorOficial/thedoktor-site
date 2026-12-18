@@ -1,10 +1,46 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../consts';
 ---
 
-<BaseLayout title="Sobre" description="Sobre o projeto The Doktor.">
-	<h1>Sobre</h1>
-	<p class="lead">
-		Espaço dedicado a projetos práticos, infraestrutura, tecnologia e análises do dia a dia.
-	</p>
+<BaseLayout title="Sobre" description={`Sobre o projeto ${SITE_TITLE}.`}>
+	<article class="prose">
+		<h1>Sobre</h1>
+		<p class="lead">
+			O {SITE_TITLE} é um espaço independente dedicado a projetos práticos, infraestrutura,
+			tecnologia, tutoriais e análises do dia a dia.
+		</p>
+
+		<h2>O que você encontra aqui</h2>
+		<ul>
+			<li>
+				<strong>Tutoriais e projetos práticos:</strong> guias passo a passo testados na prática,
+				como instalação de sistemas Linux em hardware alternativo, servidores domésticos e
+				automação.
+			</li>
+			<li>
+				<strong>Blog e resenhas:</strong> reflexões, aprendizados técnicos e resenhas de livros e
+				ferramentas.
+			</li>
+			<li>
+				<strong>Notícias de tecnologia:</strong> curadoria rápida para acompanhar o que importa no
+				mundo da tecnologia.
+			</li>
+			<li>
+				<strong>Recomendações:</strong> lista enxuta de itens e recursos que realmente uso e
+				indico.
+			</li>
+		</ul>
+
+		<h2>Transparência e contato</h2>
+		<p>
+			Todo o conteúdo é produzido de forma independente e com foco em clareza e utilidade real.
+			Para conhecer como lidamos com cookies, publicidade e links de afiliados, consulte nossa{' '}
+			<a href="/privacidade">Política de Privacidade</a>.
+		</p>
+		<p>
+			Tem alguma dúvida, sugestão de pauta ou encontrou algum erro em um tutorial? Fale com a
+			gente pela <a href="/contato">página de contato</a>.
+		</p>
+	</article>
 </BaseLayout>
