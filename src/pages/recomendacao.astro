@@ -48,9 +48,6 @@ const categorias = [...new Set(itens.map((item) => item.categoria))];
 												<p>{item.descricao}</p>
 											)}
 										</div>
-										<span class="cta">
-											Ver link &nearr;
-										</span>
 									</a>
 								) : (
 									<div class="card static">
@@ -160,26 +157,6 @@ const categorias = [...new Set(itens.map((item) => item.categoria))];
 		color: var(--muted);
 		font-size: 0.94rem;
 		line-height: 1.55;
-	}
-	.cta {
-		flex-shrink: 0;
-		padding: 0.4rem 0.85rem;
-		border: 1px solid var(--line);
-		border-radius: var(--radius-sm);
-		background: var(--surface);
-		color: var(--text-soft);
-		font-family: var(--font-mono);
-		font-size: 0.76rem;
-		white-space: nowrap;
-		transition:
-			border-color 0.18s ease,
-			color 0.18s ease,
-			background-color 0.18s ease;
-	}
-	a.card:hover .cta {
-		border-color: var(--line-strong);
-		background: var(--accent-dim);
-		color: var(--accent-soft);
 	}
 	.disclosure {
 		margin-top: 3rem;
