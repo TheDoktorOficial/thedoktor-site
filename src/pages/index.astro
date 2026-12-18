@@ -26,18 +26,22 @@ const posts = (await getPosts()).slice(0, 4);
 		</div>
 	</section>
 
-	<div class="section-head">
-		<h2>Posts recentes</h2>
-		<a href="/blog">ver todos &rarr;</a>
-	</div>
-	<PostList posts={posts} />
+	<div class="home-grid">
+		<section class="home-col">
+			<div class="section-head">
+				<h2>Posts recentes</h2>
+				<a href="/blog">ver todos &rarr;</a>
+			</div>
+			<PostList posts={posts} />
+		</section>
 
-	<div class="section-head">
-		<h2>Notícias RSS</h2>
-		<a href="/noticias">ver todas &rarr;</a>
-	</div>
-	<div class="panel">
-		<NewsFeed limit={6} compact />
+		<section class="home-col">
+			<div class="section-head">
+				<h2>Notícias RSS</h2>
+				<a href="/noticias">ver todas &rarr;</a>
+			</div>
+			<NewsFeed limit={6} compact />
+		</section>
 	</div>
 </BaseLayout>
 
@@ -137,11 +141,40 @@ const posts = (await getPosts()).slice(0, 4);
 		transform: scale(1.1);
 		filter: drop-shadow(0 0 22px rgba(6, 209, 252, 0.18));
 	}
-	.panel {
-		padding: 0.25rem 1.35rem;
-		border: 1px solid var(--line);
-		border-radius: var(--radius);
-		background: var(--bg-elevated);
+	.home-grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		align-items: start;
+		gap: 2.5rem;
+		margin-top: 2rem;
+	}
+	.home-col .section-head {
+		margin-top: 0;
+	}
+	.home-col :global(.card) {
+		grid-template-columns: 1fr auto;
+		gap: 0.45rem 1rem;
+		padding: 1.15rem 1.3rem;
+	}
+	.home-col :global(.meta) {
+		grid-column: 1 / -1;
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		width: 100%;
+	}
+	.home-col :global(.body) {
+		grid-column: 1;
+	}
+	.home-col :global(.read) {
+		grid-column: 2;
+		align-self: end;
+	}
+	@media (max-width: 960px) {
+		.home-grid {
+			grid-template-columns: 1fr;
+			gap: 2.75rem;
+		}
 	}
 	@media (max-width: 720px) {
 		.hero {
