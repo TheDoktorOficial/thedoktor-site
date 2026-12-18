@@ -20,16 +20,32 @@ const isActive = href === pathname || href === '/' + (subpath?.[0] || '');
 
 <style>
 	a {
-		padding-block: 0.2rem;
-		border-bottom: 2px solid transparent;
+		position: relative;
+		padding: 0.35rem 0.65rem;
+		border-radius: var(--radius-sm);
 		color: var(--muted);
 		text-decoration: none;
+		transition:
+			color 0.18s ease,
+			background-color 0.18s ease;
 	}
 	a:hover {
 		color: var(--text);
+		background: var(--surface);
 	}
 	a.active {
-		border-bottom-color: var(--red);
-		color: var(--text);
+		color: var(--accent-soft);
+		background: var(--accent-dim);
+	}
+	a.active::after {
+		content: '';
+		position: absolute;
+		left: 0.65rem;
+		right: 0.65rem;
+		bottom: -0.05rem;
+		height: 1.5px;
+		background: var(--accent);
+		border-radius: 999px;
+		box-shadow: 0 0 8px rgba(6, 209, 252, 0.75);
 	}
 </style>

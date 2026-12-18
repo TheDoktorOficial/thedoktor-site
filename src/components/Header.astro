@@ -1,13 +1,16 @@
 ---
+import logo from '../assets/TheDoktor-logo.svg';
 import { NAV, SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
 ---
 
 <header>
 	<div class="wrap bar">
-		<a class="brand" href="/">
-			<span class="mark" aria-hidden="true"></span>
-			{SITE_TITLE}
+		<a class="brand" href="/" aria-label={SITE_TITLE}>
+			<span class="logo-frame">
+				<img src={logo.src} alt="" width="44" height="44" decoding="async" />
+			</span>
+			<span class="brand-name">{SITE_TITLE}</span>
 		</a>
 		<nav aria-label="Principal">
 			{NAV.map((item) => <HeaderLink href={item.href}>{item.label}</HeaderLink>)}
@@ -17,37 +20,74 @@ import HeaderLink from './HeaderLink.astro';
 
 <style>
 	header {
+		position: sticky;
+		top: 0;
+		z-index: 50;
 		border-bottom: 1px solid var(--line);
+		background: rgba(8, 10, 14, 0.78);
+		backdrop-filter: blur(14px);
+		-webkit-backdrop-filter: blur(14px);
 	}
 	.bar {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
 		justify-content: space-between;
-		gap: 0.5rem 1.5rem;
-		padding-block: 1.1rem;
+		gap: 0.75rem 1.5rem;
+		padding-block: 0.85rem;
 	}
 	.brand {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.6rem;
+		gap: 0.7rem;
 		color: var(--text);
-		font-weight: 700;
-		letter-spacing: -0.01em;
 		text-decoration: none;
+		transition: opacity 0.18s ease;
 	}
 	.brand:hover {
 		color: var(--text);
+		opacity: 0.92;
 	}
-	.mark {
-		width: 0.65rem;
-		height: 0.65rem;
-		background: var(--red);
+	.logo-frame {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.35rem;
+		height: 2.35rem;
+		border-radius: var(--radius-sm);
+		overflow: hidden;
+		background: #05070a;
+		border: 1px solid var(--line);
+		box-shadow: 0 0 18px rgba(6, 209, 252, 0.12);
+		flex-shrink: 0;
+	}
+	.logo-frame img {
+		width: 100%;
+		height: 100%;
+		object-fit: contain;
+		transform: scale(1.22);
+		display: block;
+	}
+	.brand-name {
+		font-weight: 700;
+		font-size: 0.98rem;
+		letter-spacing: -0.015em;
+		white-space: nowrap;
 	}
 	nav {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.25rem 1.25rem;
-		font-size: 0.95rem;
+		align-items: center;
+		gap: 0.2rem 0.35rem;
+		font-size: 0.9rem;
+	}
+	@media (max-width: 640px) {
+		.bar {
+			padding-block: 0.75rem;
+		}
+		nav {
+			width: 100%;
+			gap: 0.15rem 0.25rem;
+		}
 	}
 </style>
