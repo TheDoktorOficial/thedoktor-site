@@ -81,7 +81,7 @@ content:
         label: Descrição Geral
         type: text
       - name: adsenseClientId
-        label: Google AdSense ID (ex.: ca-pub-0000000000000000)
+        label: Google AdSense ID
         type: string
       - name: nav
         label: Itens do Menu
