@@ -1,8 +1,6 @@
 ---
-title: Influência da IA no cotidiano das pessoas
-description: >-
-  Uma breve reflexão - aletória - sobre o impacto das IAs no cotidiano das
-  pessoas
+title: Pensamentos aleatórios 1 -Inteligência Artificial
+description: Uma breve reflexão - aletória - sobre as IAs
 pubDate: 2026-12-18
 updatedDate: 2026-12-18
 tags:
